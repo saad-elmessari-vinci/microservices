@@ -1,0 +1,23 @@
+server:
+  port: 8081
+spring:
+  datasource:
+    url: jdbc:h2:mem:productdb;MODE=LEGACY;DB_CLOSE_DELAY=-1
+    driverClassName: org.h2.Driver
+    username: sa
+    password: ''
+  jpa:
+    hibernate:
+      ddl-auto: update
+    defer-datasource-initialization: true
+  sql:
+    init:
+      mode: always
+  h2:
+    console:
+      enabled: true
+  rabbitmq:
+    host: localhost      # ton RabbitMQ
+    port: 5672           # port AMQP (pas le 15672)
+    username: guest
+    password: guest
